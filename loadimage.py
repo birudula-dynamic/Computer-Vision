@@ -23,4 +23,6 @@ cv2.imwrite("contrast_output.jpg",contrast_img)
 #----------HISTOGRAM PROCESSING---------------
 
 color=('b','g','r')
+to be continued
+
 
